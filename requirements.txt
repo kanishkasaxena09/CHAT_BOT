@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-core
+langchain-groq
+langchain-community
+streamlit
+requests
+python-dotenv
+
+#pip install --upgrade -r requirements.txt
